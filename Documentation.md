@@ -1,0 +1,1 @@
+# Welcome to LAMPREY's documentation
